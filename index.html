@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Bagas - HOMEPAGE</title>
+</head>
+
+<body class="bg-dark text-light">
+    <div class="container-fluid" style="height: 100vh;">
+        <!-- nav section start -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top">
+            <div class="container-fluid px-0">
+                <a class="navbar-brand" href="#">TOURGUIDE</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/paket">Paket</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/contact/index.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/kupon">Kupon</a>
+                        </li>
+                        </li>
+                    </ul>
+                    <form class="d-flex" onsubmit="event.preventDefault(); cariKonten();">
+                        <input class="form-control me-2" type="search" id="searchInput" placeholder="Search"
+                            aria-label="Search">
+                        <button class="btn btn-outline-light" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <!-- nav section end -->
+
+        <!--carousel images-->
+
+        <div id="carouselExampleDark" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+
+                    aria-current="true" aria-label="Slide 1"></button>
+
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+
+                    aria-label="Slide 2"></button>
+
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+
+                    aria-label="Slide 3"></button>
+
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active" data-bs-interval="10000">
+
+                    <img src="assets/pics01.jpg" class="d-block w-100" alt="error img"
+
+                        style="height: 450px; object-fit: cover;">
+
+                    <div class="carousel-caption">
+
+                        <h5>MENATAP DUNIA DARI PUNCAK TERTINGGI</h5>
+
+                        <p>Bersama kami, rasakan magisnya fajar pertama di atas awan Indonesia dengan jalur aman dan
+
+                            pemandu bersertifikasi.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="carousel-item" data-bs-interval="2000">
+
+                    <img src="assets/pics02.jpg" class="d-block w-100" alt="..."
+
+                        style="height: 450px; object-fit: cover;">
+
+                    <div class="carousel-caption">
+
+                        <h5>TENDA NYAMAN, SAHABAT BARU, CERITA BARU</h5>
+
+                        <p>Tidur nyenyak di tengah dinginnya gunung. Kami siapkan tenda double layer, sleeping bag
+
+                            hangat, dan santapan bergizi terbaik khusus untuk Anda.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <img src="assets/pics03.jpg" class="d-block w-100" alt="..."
+
+                        style="height: 450px; object-fit: cover;">
+
+                    <div class="carousel-caption">
+
+                        <h5>TAK KAN ADA PUNCAK YANG TAK BISA ANDA CAPAI</h5>
+
+                        <p>Atur rute custom Anda sendiri ke jajaran gunung legendaris Indonesia. Kami siap memikul beban
+
+                            Anda, Anda cukup nikmati perjalanannya.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
+
+                data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+                <span class="visually-hidden">Previous</span>
+
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark"
+
+                data-bs-slide="next">
+
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+                <span class="visually-hidden">Next</span>
+
+            </button>
+
+        </div>
+
+        <!--carousel images end-->
+
+        <div class="row align-items-center mt-4">
+        <div class="row align-items-center mt-4">
+            <div class="col-12">
+                <img src="/assets/logo.jpg" widht="150" height="150" style="display: block; margin: 0 auto;"
+                    alt="error image" />
+                <h2 class="mt-2" style="text-align: center;">BAGAS - Professional Guide</h2>
+                <p style="text-align: center; font-style: italic;">Telah memandu lebih dari 200+ pendaki dari berbagai
+                    belahan dunia menaklukkan gunung-gunung ekstrem di Indonesia secara aman dan berkesan.</p>
+            </div>
+        </div>
+        <div class="row text-dark mt-4">
+            <div class="col-sm-4 g-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Paket Trip</h5>
+                        <p class="card-text">Temukan berbagai paket pendakian mulai dari Open Trip yang ramah pemula
+                            hingga Private Trip VIP yang bisa dicustom sesukamu.</p>
+                        <a href="/paket" class="btn btn-dark d-block">Lihat Paket</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4 g-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Konsultasi & Booking Gratis</h5>
+                        <p class="card-text">Masih bingung pilih gunung atau fisik belum siap? Hubungi kami langsung
+                            untuk konsultasi persiapan pendakianmu secara gratis.</p>
+                        <a href="/contact" class="btn btn-dark d-block">Hubungi Kami</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4 g-4">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Promo & Kupon Menarik</h5>
+                        <p class="card-text">Mau mendaki dengan harga lebih hemat? Klaim berbagai kode kupon potongan
+                            harga spesial untuk trip pertamamu atau potongan rombongan di sini.</p>
+                        <a href="/kupon" class="btn btn-dark d-block">Cek Kupon</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script>
+        function cariKonten() {
+            const kataKunci = document.getElementById('searchInput').value.toLowerCase().trim();
+            if (kataKunci === "") return;
+
+            if (kataKunci === "home" || kataKunci === "beranda" || kataKunci === "utama") {
+                window.location.href = "/";
+                return;
+            } else if (kataKunci === "paket" || kataKunci === "trip" || kataKunci === "tour") {
+                window.location.href = "/paket";
+                return;
+            } else if (kataKunci === "contact" || kataKunci === "kontak" || kataKunci === "hubungi") {
+                window.location.href = "/contact/index.html";
+                return;
+            } else if (kataKunci === "kupon" || kataKunci === "gallery" || kataKunci === "galeri" || kataKunci === "promo") {
+                window.location.href = "/kupon";
+                return;
+            }
+
+            const cards = document.querySelectorAll('.card, .accordion-item');
+            let ditemukan = false;
+
+            for (let card of cards) {
+                const textContent = card.textContent.toLowerCase();
+                if (textContent.includes(kataKunci)) {
+                    const button = card.querySelector('.accordion-button');
+                    if (button && button.classList.contains('collapsed')) {
+                        button.click();
+                    }
+
+                    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                    card.style.outline = "3px solid #ffc107";
+                    setTimeout(() => {
+                        card.style.outline = "none";
+                    }, 2000);
+
+                    ditemukan = true;
+                    break;
+                }
+            }
+
+            if (!ditemukan) {
+                alert("Konten '" + kataKunci + "' tidak ditemukan di halaman ini!");
+            }
+        }
+    </script>
+</body>
+
+</html>
