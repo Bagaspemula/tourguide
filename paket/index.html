@@ -10,11 +10,10 @@
 </head>
 
 <body class="bg-dark text-light">
-    <div class="container-fluid"
-        style="min-height: 100vh; display: flex; flex-direction: column; justify-content: space-between;">
+    <div class="container-fluid min-vh-100 px-0 d-flex flex-column justify-content-between">
         <div>
             <!-- nav section start -->
-            <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light sticky-top px-3">
                 <div class="container-fluid px-0">
                     <a class="navbar-brand" href="#">TOURGUIDE</a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
@@ -25,16 +24,16 @@
                     <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
                         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                             <li class="nav-item">
-                                <a class="nav-link" aria-current="page" href="/">Home</a>
+                                <a class="nav-link" href="../index.html">Home</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link active" href="/paket">Paket</a>
+                                <a class="nav-link active" aria-current="page" href="index.html">Paket</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="/contact/index.html">Contact</a>
+                                <a class="nav-link" href="../contact/index.html">Contact</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="/kupon">Kupon</a>
+                                <a class="nav-link" href="../kupon/index.html">Kupon</a>
                             </li>
                         </ul>
                         <form class="d-flex" onsubmit="event.preventDefault(); cariKonten();">
@@ -57,7 +56,7 @@
                         <div class="card position-relative h-100 shadow-sm border-0 bg-light"
                             style="max-width: 360px; overflow: hidden;">
                             <!-- FOTO DI PALING ATAS -->
-                            <img src="/assets/paket01.jpg" class="card-img-top object-fit-cover" alt="Paket Santai"
+                            <img src="../assets/paket01.jpg" class="card-img-top object-fit-cover" alt="Paket Santai"
                                 style="height: 220px;">
 
                             <!-- Badge harga -->
@@ -74,7 +73,7 @@
                                     biaya lebih hemat namun tetap seru.
                                 </p>
                                 <!-- Tombol Aksi -->
-                                <a href="https://wa.me/yournumber"
+                                <a href="../contact/index.html"
                                     class="btn btn-warning w-100 fw-bold text-dark mt-auto">Booking Sekarang</a>
                             </div>
                         </div>
@@ -85,7 +84,7 @@
                         <div class="card position-relative h-100 shadow-sm border-0 bg-light"
                             style="max-width: 360px; overflow: hidden;">
                             <!-- FOTO DI PALING ATAS -->
-                            <img src="/assets/paket02.jpg" class="card-img-top object-fit-cover" alt="Paket Premium"
+                            <img src="../assets/paket02.jpg" class="card-img-top object-fit-cover" alt="Paket Premium"
                                 style="height: 220px;">
 
                             <!-- Badge harga -->
@@ -102,7 +101,7 @@
                                     gunung, dan dokumentasi premium.
                                 </p>
                                 <!-- Tombol Aksi -->
-                                <a href="https://wa.me/yournumber"
+                                <a href="../contact/index.html"
                                     class="btn btn-warning w-100 fw-bold text-dark mt-auto">Amankan Slot</a>
                             </div>
                         </div>
@@ -113,7 +112,7 @@
                         <div class="card position-relative h-100 shadow-sm border-0 bg-light"
                             style="max-width: 360px; overflow: hidden;">
                             <!-- FOTO DI PALING ATAS -->
-                            <img src="/assets/paket3.jpg" class="card-img-top object-fit-cover" alt="Paket Privat"
+                            <img src="../assets/paket3.jpg" class="card-img-top object-fit-cover" alt="Paket Privat"
                                 style="height: 220px;">
 
                             <!-- Badge harga -->
@@ -130,7 +129,7 @@
                                     dokumentasi drone sinematik.
                                 </p>
                                 <!-- Tombol Aksi -->
-                                <a href="https://wa.me/yournumber"
+                                <a href="../contact/index.html"
                                     class="btn btn-outline-warning w-100 fw-bold text-dark mt-auto">Hubungi Kami</a>
                             </div>
                         </div>
@@ -150,18 +149,17 @@
             const kataKunci = document.getElementById('searchInput').value.toLowerCase().trim();
             if (kataKunci === "") return;
 
-            // 1. Redirect otomatis jika mengetik nama menu utama
             if (kataKunci === "home" || kataKunci === "beranda" || kataKunci === "utama") {
-                window.location.href = "/";
+                window.location.href = "../index.html";
                 return;
             } else if (kataKunci === "paket" || kataKunci === "trip" || kataKunci === "tour") {
-                window.location.href = "/paket";
+                window.location.href = "index.html";
                 return;
             } else if (kataKunci === "contact" || kataKunci === "kontak" || kataKunci === "hubungi") {
-                window.location.href = "/contact/index.html";
+                window.location.href = "../contact/index.html";
                 return;
             } else if (kataKunci === "kupon" || kataKunci === "gallery" || kataKunci === "galeri" || kataKunci === "promo") {
-                window.location.href = "/kupon";
+                window.location.href = "../kupon/index.html";
                 return;
             }
 
